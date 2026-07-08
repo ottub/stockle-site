@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ストックル</title>
+<style>
+  :root { --accent:#9A8267; --bg:#FCFAF4; --fg:#483F35; --muted:#9B9082; --card:#F7F3EC; --line:#E4DACB; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#17140F; --fg:#EDE6DB; --muted:#A79C8E; --card:#221D16; --line:#3A3227; } }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Segoe UI",sans-serif;
+         background:var(--bg); color:var(--fg); line-height:1.8; }
+  .hero { background:linear-gradient(135deg,#9A8267,#B1786A); color:#fff; padding:72px 24px; text-align:center; }
+  .hero h1 { margin:0; font-size:34px; font-weight:700; letter-spacing:2px; }
+  .hero p { margin:12px 0 0; opacity:.92; font-size:16px; }
+  main { max-width:680px; margin:0 auto; padding:40px 24px 64px; text-align:center; }
+  p { font-size:16px; }
+  .links { display:flex; gap:16px; justify-content:center; flex-wrap:wrap; margin:32px 0; }
+  .links a { display:inline-block; background:var(--card); border:1px solid var(--line); border-radius:12px;
+             padding:14px 24px; color:var(--accent); text-decoration:none; font-weight:600; }
+  footer { text-align:center; color:var(--muted); font-size:12px; padding:24px; }
+</style>
+</head>
+<body>
+  <div class="hero">
+    <h1>ストックル</h1>
+    <p>暮らしの消耗品を、切らさない。</p>
+  </div>
+  <main>
+    <p>買った日と使い切った日を記録するだけ。おうちの消耗品のペースを覚えて、無くなりそうな頃をそっとお知らせする、日用品ストック管理アプリです。</p>
+    <div class="links">
+      <a href="privacy.html">プライバシーポリシー</a>
+      <a href="support.html">サポート</a>
+    </div>
+  </main>
+  <footer>© 2026 ストックル</footer>
+</body>
+</html>
